@@ -37,7 +37,7 @@ The project provides a collection of image processing filters that allow users t
 Clone the repository:
 
 ```bash
-git clone <REPOSITORY-URL>
+git clone <https://github.com/KHALED-AMR-7777/Image-Processing-Project/tree/main>
 ```
 
 Navigate to the project directory:
