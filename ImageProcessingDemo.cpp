@@ -13,7 +13,7 @@ int main() {
 
     for (int i = 0; i < image.width; ++i) {
         for (int j = 0; j < image.height; ++j) {
-            unsigned  int avg = 0; // Initialize average value..
+            unsigned  int avg = 0; // Initialize average value
 
             for (int k = 0; k < 3; ++k) {
                 avg += image(i, j, k); // Accumulate pixel values
