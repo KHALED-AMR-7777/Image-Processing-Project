@@ -26,30 +26,11 @@ The project provides a collection of image processing filters that allow users t
 
 | Member        | Contribution               |
 | ------------- | -------------------------- |
-| Khaled        | 4 Image Processing Filters |
-| Team Member 2 | 4 Image Processing Filters |
-| Team Member 3 | 4 Image Processing Filters |
-| Team Member 4 | 4 Image Processing Filters |
+| Khaled Amr    | 4 Image Processing Filters |
+| Amr Emad      | 4 Image Processing Filters |
+| Ahmed Nasser  | 4 Image Processing Filters |
+| Ziyad Mohamed | 4 Image Processing Filters |
 
-## 📁 Project Structure
-
-```text
-Image-Processing-Project/
-│
-├── src/
-│   ├── main.cpp
-│   ├── filters/
-│   └── menu/
-│
-├── include/
-│
-├── images/
-│   ├── input/
-│   └── output/
-│
-├── README.md
-└── .gitignore
-```
 
 ## 🚀 How to Run
 
