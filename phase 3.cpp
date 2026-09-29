@@ -17,7 +17,7 @@ void processAndSaveImage(const string& inputPath, FilterFunc filter, const strin
 }
 
 // -----------------------------
-// Filter 15: Image Skewing
+// Filter 17: Image Skewing
 // -----------------------------
 
 // using AI : linear displacement equation 
@@ -38,7 +38,7 @@ void skewImage(Image &img) {
 
 
 // -----------------------------
-// Filter 16 : Oil painting
+// Filter 18 : Oil painting
 // -----------------------------
 
 

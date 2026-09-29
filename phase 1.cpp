@@ -37,7 +37,7 @@ void applyGrayscale(Image &img) {
 }
 
 // -----------------------------
-// Filter 15 : Flip Image
+// Filter 5 : Flip Image
 // -----------------------------
 
 
