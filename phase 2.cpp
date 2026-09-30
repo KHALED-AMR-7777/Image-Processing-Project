@@ -16,9 +16,6 @@ void processAndSaveImage(const string& inputPath, FilterFunc filter, const strin
     }
 }
 
-// -----------------------------
-// Filter 9: Merge Images 
-// -----------------------------
 
 void mergeImages(Image &img1, const string &secondImagePath) {
     Image img2(secondImagePath); 
@@ -38,11 +35,6 @@ void mergeImages(Image &img1, const string &secondImagePath) {
 
     img1 = result; 
 }
-
-
-// -----------------------------
-// Filter 13 : Wano does not have good natural sunlight. Can you fix that?
-// -----------------------------
 
 void applySunlightFix(Image &img) {
     for (int i = 0; i < img.width; i++) {

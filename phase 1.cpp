@@ -16,9 +16,6 @@ void processAndSaveImage(const string& inputPath, FilterFunc filter, const strin
     }
 }
 
-// -----------------------------
-// Filter 1: Grayscale Conversion
-// -----------------------------
 void applyGrayscale(Image &img) {
     for (int i = 0; i < img.width; i++) {
         for (int j = 0; j < img.height; j++) {
@@ -35,10 +32,6 @@ void applyGrayscale(Image &img) {
         }
     }
 }
-
-// -----------------------------
-// Filter 5 : Flip Image
-// -----------------------------
 
 
 void flipImage(Image &img, bool horizontal = true) {
