@@ -4,7 +4,7 @@
 // Program: Baby Photoshop 
 // File Name : CS213_A1_Part2_[S5,S6]_[20250066]_[20250211]_[20250257]_[20250453].cpp
 
-// Video Demo :
+// Video Demo (Google Drive) : https://drive.google.com/drive/folders/1p23k9UPNZqgbNlRb_LnY_ejdWa7VvS8t?usp=drive_link
 // Shared Document : https://docs.google.com/document/d/1FREmIFEEfI-KiCpuww-zJyd7dtvDBpxhbhjySg69i_Y/edit?tab=t.0
 
 
