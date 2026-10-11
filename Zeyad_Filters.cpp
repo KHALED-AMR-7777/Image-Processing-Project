@@ -14,40 +14,41 @@ void applyInvertFilter(Image& img)
 }
 
 
-// Filter 5: Flip
-void applyFlipFilter(Image& img)
+// Filter 7 : Darken and Lighten
+void applyDarkenLightenFilter(Image& img)
 {
     int choice;
-
-    cout << "\n1- Horizontal, 2- Vertical: ";
+    cout << "\n--- Darken and Lighten Filter ---\n";
+    cout << "1. Lighten Image (50%)\n";
+    cout << "2. Darken Image (50%)\n";
+    cout << "Choice (1 or 2): ";
     cin >> choice;
 
     if (choice != 1 && choice != 2)
     {
-        cout << "Invalid choice.\n";
+        cout << "Invalid choice! Returning to menu.\n";
         return;
     }
 
-    for (int y = 0; y < img.height; y++)
+    int pix;
+
+    for (int i = 0; i < img.width;i++)
     {
-        for (int x = 0; x < img.width; x++)
+        for (int j = 0; j < img.height;j++)
         {
-            int otherX = x;
-            int otherY = y;
-
-            if (choice == 1)
-                otherX = img.width - 1 - x;
-            else
-                otherY = img.height - 1 - y;
-
-            if ((choice == 1 && x < img.width / 2) ||
-                (choice == 2 && y < img.height / 2))
+            for (int c = 0; c < 3; ++c)
             {
-                for (int c = 0; c < 3; c++)
+                pix = img(i, j, c);
+
+                if (choice == 1)
                 {
-                    int temp = img(x, y, c);
-                    img(x, y, c) = img(otherX, otherY, c);
-                    img(otherX, otherY, c) = temp;
+                    
+                    img(i, j, c) = pix + (255 - pix) * 0.5;
+                }
+                else if (choice == 2)
+                {
+                   
+                    img(i, j, c) = pix * 0.5;
                 }
             }
         }
